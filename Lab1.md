@@ -1,4 +1,4 @@
-![Board](https://github.com/Belhadjmo/CS5551_Lab-Assignments/blob/master/Lab1/Documentation/Board.png)Name: Mohammed Belhadj Larbi
+![Milestone 1](https://github.com/Belhadjmo/CS5551_Lab-Assignments/blob/master/Lab1/Documentation/Burndown%20Milestone%201.png)![Board](https://github.com/Belhadjmo/CS5551_Lab-Assignments/blob/master/Lab1/Documentation/Board.png)Name: Mohammed Belhadj Larbi
 
 ClassID: 3
 
