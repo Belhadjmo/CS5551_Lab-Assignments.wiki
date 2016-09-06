@@ -1,4 +1,4 @@
-Name: Mohammed Belhadj Larbi
+![Board](https://github.com/Belhadjmo/CS5551_Lab-Assignments/blob/master/Lab1/Documentation/Board.png)Name: Mohammed Belhadj Larbi
 
 ClassID: 3
 
