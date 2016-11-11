@@ -1,6 +1,6 @@
-
-
-
+![Login](https://github.com/Belhadjmo/CS5551_Lab-Assignments/blob/master/Lab%205/Documentation/Login.png)
+![Registration](https://github.com/Belhadjmo/CS5551_Lab-Assignments/blob/master/Lab%205/Documentation/Registration.png)
+https://github.com/Belhadjmo/CS5551_Lab-Assignments/blob/master/Lab%205/Documentation/quick-edit.png
 Mohammed Belhadj Larbi (03)
 
 Report:
